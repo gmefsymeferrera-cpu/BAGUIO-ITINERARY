@@ -636,7 +636,8 @@ if selected_tab == "📅 3-Day Itinerary":
                     "transit": "🚕 Taxi (~15 mins) to Benguet Prime Hotel / Session Road",
                 },
                 {
-                    "time": "3:00 PM – 6:30 PM", (pick some places)",
+                    "time": "3:00 PM – 6:30 PM",
+                    "title": "Free Time",
                     "desc": "Bahala na si batman kung saan mapunta",
                     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgPdYiavN3Dn0p1OoRceL-Jf3za73-xn0VrsiBjFK2Ow&s=10",
                     "transit": "Back to Benguet Prime Hotel / Session Road",
