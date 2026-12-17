@@ -765,12 +765,20 @@ elif selected_tab == "🎒 Packing Checklist":
     st.markdown("Check off essentials for your highland escape:")
 
     checklist_items = [
-        "Warm wool jacket or cashmere sweater (Baguio evenings drop significantly)",
-        "Comfortable walking shoes or boots (For heritage walks and pine trails)",
-        "Insulated or reusable tumbler for hot chocolate and mountain tea",
+        "Warm wool jacket",
+        "Comfortable walking shoes",
+        "Insulated or reusable tumbler",
         "Compact umbrella / lightweight weather shell",
         "Power bank and high-speed charging cables",
-        "Philippine Peso cash & small bills (Essential for local taxis & night markets)",
+        "Cash & small bills",
+        "Shampoo & Conditioner",
+        "Soap",
+        "Lotion",
+        "3 day Outfits",
+        "2 Sleep Wear",
+        "Skincare Products",
+        "Tootbrush & Toothpaste",
+        "Tickets",
     ]
 
     checked_states = []
