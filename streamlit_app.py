@@ -652,7 +652,7 @@ if selected_tab == "📅 3-Day Itinerary":
                     "time": "7:30 AM – 10:00 AM",
                     "title": "1. La Trinidad Strawberry Farm & StoBoSa",
                     "desc": "Pick fresh strawberries, enjoy strawberry taho, and admire the vibrant hillside mural art.",
-                    "img": "hhttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ94301FWTPmMbh6uZPPF0uHduUILp45cB64mY9UtIDNQ&s=10",
+                    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ94301FWTPmMbh6uZPPF0uHduUILp45cB64mY9UtIDNQ&s=10",
                     "transit": "🚕 Taxi (~15 mins) to Tam-awan Village",
                 },
                 {
@@ -674,11 +674,12 @@ if selected_tab == "📅 3-Day Itinerary":
                     "title": "4. Farewell Lunch on Session Road & Departure",
                     "desc": "Relish a final meal on Session Road before heading to the bus terminal for departure.",
                     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ4bf2XEbk4gIyxjSMHO6eN61oEAUBR_Yqs8iXdoiciQ&s=10",
+                    "transit": "Walking Walking",
                 },
                 {
                     "time": "8:00 PM",
                     "title": "Travel Back to Home",
-                    "desc": "",
+                    "desc": "Bye bye, Baguio",
                     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStDEHGcbta_BFe1YrndE-t6ZyV8oqOT8rmiCzlCHROmQ&s=10",
                     "transit": "🚌 Safe travels back home!",
                 },
