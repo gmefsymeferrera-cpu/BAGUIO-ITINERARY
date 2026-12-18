@@ -767,7 +767,7 @@ elif selected_tab == "🎒 Packing Checklist":
     checklist_items = [
         "Warm wool jacket",
         "Comfortable walking shoes",
-        "Insulated or reusable tumbler",
+        "Tumbler",
         "Compact umbrella / lightweight weather shell",
         "Power bank and high-speed charging cables",
         "Cash & small bills",
@@ -779,6 +779,7 @@ elif selected_tab == "🎒 Packing Checklist":
         "Skincare Products",
         "Tootbrush & Toothpaste",
         "Tickets",
+        "Medicine",
     ]
 
     checked_states = []
